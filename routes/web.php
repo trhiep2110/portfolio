@@ -21,7 +21,4 @@ Route::get('/about', function () {
 })->name('about');
 
 
-
-Route::get('/contact', [ContactController::class, 'index'])->name('contact');
-
-Route::post('/contact', [ContactController::class, 'store'])->name('contact.store');
+Route::view('/contact', 'contact')->name('contact');

@@ -1,4 +1,4 @@
-<article class="project-card js-project-card js-project-reveal" id="{{ $project['id'] }}">
+<article class="project-card js-project-card" id="{{ $project['id'] }}" data-cursor="View">
 
     <div class="project-card__visual">
 
@@ -13,22 +13,18 @@
 
                 <span class="project-brand__icon">
 
-                    @if(($project['icon'] ?? '') === 'layout')
-
-                    <svg viewBox="0 0 24 24" aria-hidden="true">
-                        <rect x="3" y="4" width="18" height="16" rx="2" />
-                        <path d="M3 9h18" />
-                        <path d="M8 9v11" />
-                    </svg>
-
+                    @if (($project['icon'] ?? '') === 'layout')
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <rect x="3" y="4" width="18" height="16" rx="2" />
+                            <path d="M3 9h18" />
+                            <path d="M8 9v11" />
+                        </svg>
                     @else
-
-                    <svg viewBox="0 0 24 24" aria-hidden="true">
-                        <path d="m8 9-4 3 4 3" />
-                        <path d="m16 9 4 3-4 3" />
-                        <path d="m14 5-4 14" />
-                    </svg>
-
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="m8 9-4 3 4 3" />
+                            <path d="m16 9 4 3-4 3" />
+                            <path d="m14 5-4 14" />
+                        </svg>
                     @endif
 
                 </span>
@@ -108,12 +104,10 @@
 
                 <div class="project-meta__items">
 
-                    @foreach($project['features'] as $feature)
-
-                    <span>
-                        {{ $feature }}
-                    </span>
-
+                    @foreach ($project['features'] as $feature)
+                        <span>
+                            {{ $feature }}
+                        </span>
                     @endforeach
 
                 </div>
@@ -129,12 +123,10 @@
 
                 <div class="project-meta__items">
 
-                    @foreach($project['contributions'] as $contribution)
-
-                    <span>
-                        {{ $contribution }}
-                    </span>
-
+                    @foreach ($project['contributions'] as $contribution)
+                        <span>
+                            {{ $contribution }}
+                        </span>
                     @endforeach
 
                 </div>
@@ -149,52 +141,48 @@
 
             <div class="project-stack">
 
-                @foreach($project['stack'] as $technology)
-
-                <span>
-                    {{ $technology }}
-                </span>
-
+                @foreach ($project['stack'] as $technology)
+                    <span>
+                        {{ $technology }}
+                    </span>
                 @endforeach
 
             </div>
 
 
 
-            @if(!empty($project['link']) || !empty($project['github']))
+            @if (!empty($project['link']) || !empty($project['github']))
 
-            <div class="project-links">
+                <div class="project-links">
 
-                @if(!empty($project['link']))
+                    @if (!empty($project['link']))
+                        <a href="{{ $project['link'] }}" target="_blank" rel="noopener noreferrer"
+                            class="project-link">
+                            Live Demo
 
-                <a href="{{ $project['link'] }}" target="_blank" rel="noopener noreferrer" class="project-link">
-                    Live Demo
+                            <svg viewBox="0 0 24 24">
+                                <path d="M7 17 17 7" />
+                                <path d="M7 7h10v10" />
+                            </svg>
 
-                    <svg viewBox="0 0 24 24">
-                        <path d="M7 17 17 7" />
-                        <path d="M7 7h10v10" />
-                    </svg>
-
-                </a>
-
-                @endif
+                        </a>
+                    @endif
 
 
-                @if(!empty($project['github']))
+                    @if (!empty($project['github']))
+                        <a href="{{ $project['github'] }}" target="_blank" rel="noopener noreferrer"
+                            class="project-link">
+                            GitHub
 
-                <a href="{{ $project['github'] }}" target="_blank" rel="noopener noreferrer" class="project-link">
-                    GitHub
+                            <svg viewBox="0 0 24 24">
+                                <path d="M7 17 17 7" />
+                                <path d="M7 7h10v10" />
+                            </svg>
 
-                    <svg viewBox="0 0 24 24">
-                        <path d="M7 17 17 7" />
-                        <path d="M7 7h10v10" />
-                    </svg>
+                        </a>
+                    @endif
 
-                </a>
-
-                @endif
-
-            </div>
+                </div>
 
             @endif
 

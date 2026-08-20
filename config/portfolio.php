@@ -200,32 +200,157 @@ return [
 
         'stack' => [
 
-            'PHP',
+            [
+                'name' => 'Laravel',
+                'icon' => 'laravel',
+            ],
 
-            'Laravel',
+            [
+                'name' => 'PHP',
+                'icon' => 'php',
+            ],
 
-            'WordPress',
+            [
+                'name' => 'WordPress',
+                'icon' => 'wordpress',
+            ],
 
-            'WooCommerce',
+            [
+                'name' => 'WooCommerce',
+                'icon' => 'woocommerce',
+            ],
 
-            'HTML5',
+            [
+                'name' => 'JavaScript',
+                'icon' => 'javascript',
+            ],
 
-            'CSS3',
+            [
+                'name' => 'MySQL',
+                'icon' => 'mysql',
+            ],
 
-            'JavaScript',
+            [
+                'name' => 'Bootstrap',
+                'icon' => 'bootstrap',
+            ],
 
-            'jQuery',
+            [
+                'name' => 'jQuery',
+                'icon' => 'jquery',
+            ],
 
-            'MySQL',
+            [
+                'name' => 'Git',
+                'icon' => 'git',
+            ],
 
-            'Bootstrap',
+            [
+                'name' => 'GitHub',
+                'icon' => 'github',
+            ],
 
-            'Git',
+            [
+                'name' => 'HTML5',
+                'icon' => 'html5',
+            ],
 
-            'GitHub',
+            [
+                'name' => 'CSS3',
+                'icon' => 'css',
+            ],
 
         ],
 
+
+        'stack_groups' => [
+
+            [
+                'title' => 'LANGUAGES',
+                'items' => [
+                    'PHP',
+                    'JavaScript',
+                    'HTML5',
+                    'CSS3',
+                ],
+            ],
+
+            [
+                'title' => 'BACKEND',
+                'items' => [
+                    'Laravel',
+                    'PHP',
+                    'REST API',
+                ],
+            ],
+
+            [
+                'title' => 'WORDPRESS',
+                'items' => [
+                    'WordPress',
+                    'WooCommerce',
+                    'ACF',
+                    'Elementor',
+                ],
+            ],
+
+            [
+                'title' => 'FRONTEND',
+                'items' => [
+                    'Bootstrap',
+                    'jQuery',
+                    'JavaScript',
+                    'Responsive UI',
+                ],
+            ],
+
+            [
+                'title' => 'DATABASE',
+                'items' => [
+                    'MySQL',
+                    'phpMyAdmin',
+                ],
+            ],
+
+            [
+                'title' => 'TOOLS',
+                'items' => [
+                    'Git',
+                    'GitHub',
+                    'VS Code',
+                    'XAMPP',
+                    'Composer',
+                ],
+            ],
+
+            [
+                'title' => 'E-COMMERCE',
+                'items' => [
+                    'WooCommerce',
+                    'VNPay',
+                    'GHN',
+                ],
+            ],
+
+            [
+                'title' => 'AI & API',
+                'items' => [
+                    'Gemini AI',
+                    'Google OAuth',
+                    'REST API',
+                ],
+            ],
+
+            [
+                'title' => 'OTHER',
+                'items' => [
+                    'SEO Technical',
+                    'Responsive Design',
+                    'Performance',
+                ],
+            ],
+
+        ],
     ],
 
 ];
