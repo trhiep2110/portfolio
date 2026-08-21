@@ -37,7 +37,6 @@
 
             </div>
 
-
             {{-- RIGHT --}}
             <div class="contact-profile-card">
 

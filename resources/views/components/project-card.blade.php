@@ -1,189 +1,49 @@
-<article class="project-card js-project-card" id="{{ $project['id'] }}" data-cursor="View">
-
-    <div class="project-card__visual">
-
-        <div class="project-card__grid"></div>
-
-        <div class="project-card__glow"></div>
+<article class="work-project-card">
 
 
-        <header class="project-card__header">
+    {{-- IMAGE --}}
+    <div class="work-project-card__media">
+        @php
+            $projectImage = $project['image'] ?? 'assets/images/project-placeholder.svg';
+        @endphp
 
-            <div class="project-brand">
-
-                <span class="project-brand__icon">
-
-                    @if (($project['icon'] ?? '') === 'layout')
-                        <svg viewBox="0 0 24 24" aria-hidden="true">
-                            <rect x="3" y="4" width="18" height="16" rx="2" />
-                            <path d="M3 9h18" />
-                            <path d="M8 9v11" />
-                        </svg>
-                    @else
-                        <svg viewBox="0 0 24 24" aria-hidden="true">
-                            <path d="m8 9-4 3 4 3" />
-                            <path d="m16 9 4 3-4 3" />
-                            <path d="m14 5-4 14" />
-                        </svg>
-                    @endif
-
-                </span>
-
-
-                <span class="project-brand__name">
-
-                    {{ $project['label'] }}
-
-                </span>
-
-            </div>
-
-
-            <span class="project-category">
-
-                {{ $project['category'] }}
-
-            </span>
-
-        </header>
-
-
-        <div class="project-stats">
-
-            <div class="project-stat">
-
-                <span>
-                    {{ $project['scale'] }}
-                </span>
-
-            </div>
-
-
-            <div class="project-stat">
-
-                <span>
-                    {{ $project['rating'] }}
-                </span>
-
-            </div>
-
-        </div>
-
+        <img src="{{ asset($projectImage) }}" alt="{{ $project['title'] ?? 'Project' }}" loading="lazy" draggable="false">
     </div>
 
 
+    {{-- CONTENT --}}
+    <div class="work-project-card__content">
 
-    <div class="project-card__body">
+        <h3>{{ $project['title'] }}</h3>
 
-        <div>
+        <p>{{ $project['description'] }}</p>
 
-            <h3 class="project-card__title">
+        <div class="work-project-card__actions">
 
-                {{ $project['title'] }}
+            @if (!empty($project['url']))
+                <a href="{{ $project['url'] }}" class="work-project-card__button">
 
-            </h3>
+                    <span>Xem dự án</span>
 
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                        <path d="M7 17L17 7M17 7H9M17 7V15" stroke="currentColor" stroke-width="1.8"
+                            stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
 
-            <p class="project-card__description">
-
-                {{ $project['description'] }}
-
-            </p>
-
-        </div>
-
-
-
-        <div class="project-meta-grid">
-
-            <div class="project-meta">
-
-                <h4>
-                    Tính năng
-                </h4>
-
-                <div class="project-meta__items">
-
-                    @foreach ($project['features'] as $feature)
-                        <span>
-                            {{ $feature }}
-                        </span>
-                    @endforeach
-
-                </div>
-
-            </div>
-
-
-            <div class="project-meta">
-
-                <h4>
-                    Đóng góp
-                </h4>
-
-                <div class="project-meta__items">
-
-                    @foreach ($project['contributions'] as $contribution)
-                        <span>
-                            {{ $contribution }}
-                        </span>
-                    @endforeach
-
-                </div>
-
-            </div>
-
-        </div>
-
-
-
-        <div class="project-card__footer">
-
-            <div class="project-stack">
-
-                @foreach ($project['stack'] as $technology)
-                    <span>
-                        {{ $technology }}
-                    </span>
-                @endforeach
-
-            </div>
-
-
-
-            @if (!empty($project['link']) || !empty($project['github']))
-
-                <div class="project-links">
-
-                    @if (!empty($project['link']))
-                        <a href="{{ $project['link'] }}" target="_blank" rel="noopener noreferrer"
-                            class="project-link">
-                            Live Demo
-
-                            <svg viewBox="0 0 24 24">
-                                <path d="M7 17 17 7" />
-                                <path d="M7 7h10v10" />
-                            </svg>
-
-                        </a>
-                    @endif
-
-
-                    @if (!empty($project['github']))
-                        <a href="{{ $project['github'] }}" target="_blank" rel="noopener noreferrer"
-                            class="project-link">
-                            GitHub
-
-                            <svg viewBox="0 0 24 24">
-                                <path d="M7 17 17 7" />
-                                <path d="M7 7h10v10" />
-                            </svg>
-
-                        </a>
-                    @endif
-
-                </div>
-
+                </a>
+            @else
+                <span class="work-project-card__button is-disabled">
+                    <span>Xem dự án</span>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round"
+                        class="lucide lucide-external-link h-4 w-4 transition-transform duration-300 group-hover:translate-x-0.5"
+                        aria-hidden="true">
+                        <path d="M15 3h6v6"></path>
+                        <path d="M10 14 21 3"></path>
+                        <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                    </svg>
+                </span>
             @endif
 
         </div>

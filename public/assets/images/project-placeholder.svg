@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none">
+    <rect width="1600" height="1000" rx="40" fill="#F3F3F1"></rect>
+
+    <rect x="120" y="100" width="1360" height="800" rx="24" fill="white" stroke="#DDDDDA" stroke-width="2"></rect>
+
+    <rect x="120" y="100" width="1360" height="70" rx="24" fill="#FAFAF8"></rect>
+
+    <circle cx="165" cy="135" r="8" fill="#D6D6D2"></circle>
+    <circle cx="193" cy="135" r="8" fill="#D6D6D2"></circle>
+    <circle cx="221" cy="135" r="8" fill="#D6D6D2"></circle>
+
+    <rect x="180" y="240" width="430" height="28" rx="14" fill="#181818"></rect>
+
+    <rect x="180" y="292" width="310" height="16" rx="8" fill="#CECECA"></rect>
+
+    <rect x="180" y="322" width="370" height="16" rx="8" fill="#E0E0DC"></rect>
+
+    <rect x="180" y="400" width="1240" height="380" rx="22" fill="#EEEEEB"></rect>
+
+    <text x="800" y="610" text-anchor="middle" fill="#A0A09A" font-family="Arial, sans-serif" font-size="30" letter-spacing="8">
+        PROJECT PREVIEW
+    </text>
+</svg>

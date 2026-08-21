@@ -17,12 +17,22 @@ export function initCountUp() {
     }
 
 
+    const reducedMotion =
+        window.matchMedia(
+            '(prefers-reduced-motion: reduce)'
+        ).matches;
+
+
     counters.forEach(counter => {
 
         const target =
             Number(
                 counter.dataset.count
             );
+
+
+        const suffix =
+            counter.dataset.suffix || '';
 
 
         if (
@@ -32,47 +42,63 @@ export function initCountUp() {
         }
 
 
-        const suffix =
-            counter.dataset.suffix || '';
+        /*
+         * Reduced motion:
+         * hiện số cuối luôn.
+         */
+        if (reducedMotion) {
 
+            counter.textContent =
+                `${target}${suffix}`;
 
-        counter.textContent =
-            `0${suffix}`;
+            return;
+        }
 
 
         inView(
             counter,
             () => {
 
-                const state = {
-                    value: 0
-                };
+                /*
+                 * Không chạy lại lần 2.
+                 */
+                if (
+                    counter.dataset.counted ===
+                    'true'
+                ) {
+                    return;
+                }
+
+
+                counter.dataset.counted =
+                    'true';
 
 
                 animate(
-                    state,
+                    0,
+                    target,
                     {
-                        value: target
-                    },
-                    {
-                        duration: 1.4,
+
+                        duration: 1.2,
 
                         ease:
-                            'easeOut',
+                            [0.22, 1, 0.36, 1],
+
 
                         onUpdate:
-                            latest => {
+                            value => {
 
                                 counter.textContent =
-                                    `${Math.round(latest.value)}${suffix}`;
+                                    `${Math.round(value)}${suffix}`;
 
-                            }
+                            },
+
                     }
                 );
 
             },
             {
-                amount: 0.6
+                amount: 0.35
             }
         );
 

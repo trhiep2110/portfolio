@@ -3,9 +3,9 @@
 return [
 
     'projects' => [
-
         [
             'id' => 'webbanhtrungthu',
+            'group' => 'ecommerce',
             'icon' => 'code',
             'label' => 'MID AUTUMN',
             'category' => 'Laravel Website',
@@ -13,7 +13,8 @@ return [
             'title' => 'Website bán bánh trung thu',
 
             'description' => 'Hệ thống thương mại điện tử xây dựng bằng Laravel, hỗ trợ quản lý sản phẩm, giỏ hàng, đơn hàng, thanh toán, chatbot AI và hệ thống quản trị.',
-
+            'image' => 'assets/images/project-placeholder.svg',
+            'url' => null,
             'scale' => 'Đồ án cá nhân',
 
             'rating' => 'Full-stack · Laravel',
@@ -51,21 +52,16 @@ return [
 
         [
             'id' => 'eco-tour',
-
+            'group' => 'wordpress',
             'icon' => 'layout',
-
             'label' => 'ECO TOUR',
-
             'category' => 'WordPress',
-
             'title' => 'Eco Tour Thái Bình',
-
             'description' => 'Website du lịch sinh thái giới thiệu dịch vụ tại Rừng Dừa Bảy Mẫu Hội An, tập trung vào trải nghiệm khách hàng, dịch vụ tour và nhà hàng.',
-
+            'image' => 'assets/images/project-placeholder.svg',
+            'url' => null,
             'scale' => 'Website doanh nghiệp',
-
             'rating' => 'WordPress · Frontend',
-
             'features' => [
                 'Trang giới thiệu dịch vụ',
                 'Danh sách tour',
@@ -73,7 +69,6 @@ return [
                 'Responsive đa thiết bị',
                 'Quản lý nội dung WordPress',
             ],
-
             'contributions' => [
                 'Thiết kế UI website',
                 'Phát triển giao diện WordPress',
@@ -81,7 +76,6 @@ return [
                 'Custom post type và taxonomy',
                 'Tối ưu responsive',
             ],
-
             'stack' => [
                 'WordPress',
                 'PHP',
@@ -92,8 +86,33 @@ return [
             ],
 
             'link' => null,
-
             'github' => null,
+        ],
+
+    ],
+    'stats' => [
+        [
+            'value' => 20,
+            'suffix' => '+',
+            'label' => 'Dự án hoàn thành',
+        ],
+
+        [
+            'value' => 15,
+            'suffix' => '+',
+            'label' => 'Khách hàng & đối tác',
+        ],
+
+        [
+            'value' => 2,
+            'suffix' => '+',
+            'label' => 'Năm phát triển Web',
+        ],
+
+        [
+            'value' => 100,
+            'suffix' => '+',
+            'label' => 'Khách hàng hài lòng',
         ],
 
     ],
@@ -352,5 +371,247 @@ return [
 
         ],
     ],
+    'project_groups' => [
 
+        'wordpress' => [
+
+            'number' => '01',
+
+            'label' => 'WORDPRESS',
+
+            'title' =>
+            'Website WordPress cho doanh nghiệp.',
+
+            'description' =>
+            'Thiết kế và phát triển website WordPress theo yêu cầu, tập trung vào giao diện, quản trị nội dung, hiệu năng và khả năng mở rộng.',
+
+            'stack' => [
+                'WordPress',
+                'PHP',
+                'ACF',
+                'WooCommerce',
+                'Elementor',
+                'JavaScript',
+            ],
+
+        ],
+
+
+        'ecommerce' => [
+
+            'number' => '02',
+
+            'label' => 'E-COMMERCE',
+
+            'title' =>
+            'Website bán hàng & thương mại điện tử.',
+
+            'description' =>
+            'Phát triển hệ thống bán hàng từ giao diện đến quản trị, tích hợp thanh toán, vận chuyển và các nghiệp vụ thương mại điện tử.',
+
+            'stack' => [
+                'Laravel',
+                'WooCommerce',
+                'PHP',
+                'MySQL',
+                'VNPay',
+                'REST API',
+            ],
+
+        ],
+
+
+        'frontend' => [
+
+            'number' => '03',
+
+            'label' => 'FRONTEND',
+
+            'title' =>
+            'Landing Page & Interactive Website.',
+
+            'description' =>
+            'Xây dựng giao diện responsive và các trải nghiệm tương tác hiện đại với animation, WebGL và hiệu ứng chuyển động.',
+
+            'stack' => [
+                'HTML5',
+                'CSS3',
+                'JavaScript',
+                'Bootstrap',
+                'Motion',
+                'WebGL',
+            ],
+
+        ],
+
+
+        'seo' => [
+
+            'number' => '04',
+
+            'label' => 'OPTIMIZATION',
+
+            'title' =>
+            'SEO & Website Optimization.',
+
+            'description' =>
+            'Tối ưu cấu trúc, tốc độ tải trang và các yếu tố kỹ thuật giúp website thân thiện hơn với người dùng và công cụ tìm kiếm.',
+
+            'stack' => [
+                'Technical SEO',
+                'Core Web Vitals',
+                'PageSpeed',
+                'Schema',
+                'Performance',
+            ],
+
+        ],
+
+    ],
+    'plugins' => [
+
+        [
+            'number' => '01',
+            'name' => 'WooCommerce Excel Import',
+
+            'description' =>
+            'Plugin hỗ trợ import sản phẩm WooCommerce từ Excel, xử lý SKU, danh mục phân cấp, mô tả ngắn và hình ảnh từ link.',
+
+            'features' => [
+                'Import sản phẩm hàng loạt',
+                'Tự tạo hoặc chọn danh mục',
+                'Kiểm tra SKU',
+                'Import ảnh từ URL',
+            ],
+
+            'stack' => [
+                'WordPress',
+                'WooCommerce',
+                'PHP',
+                'PhpSpreadsheet',
+            ],
+
+            'status' => 'INTERNAL TOOL',
+
+            'url' => null,
+        ],
+
+        [
+            'number' => '02',
+            'name' => 'Product Filter Toolkit',
+
+            'description' =>
+            'Bộ lọc sản phẩm tùy chỉnh cho WooCommerce theo thương hiệu, loại sản phẩm, năm sản xuất và danh mục.',
+
+            'features' => [
+                'Dynamic filter',
+                'Query parameter',
+                'Custom taxonomy',
+                'Responsive UI',
+            ],
+
+            'stack' => [
+                'WordPress',
+                'WooCommerce',
+                'PHP',
+                'JavaScript',
+            ],
+
+            'status' => 'CLIENT TOOL',
+
+            'url' => null,
+        ],
+
+        [
+            'number' => '03',
+            'name' => 'Custom Login & Profile',
+
+            'description' =>
+            'Module đăng nhập và hồ sơ người dùng WordPress với giao diện tùy chỉnh, cập nhật thông tin và thông báo trạng thái.',
+
+            'features' => [
+                'Custom login',
+                'Profile update',
+                'Phone field',
+                'Toast notification',
+            ],
+
+            'stack' => [
+                'WordPress',
+                'PHP',
+                'jQuery',
+            ],
+
+            'status' => 'CLIENT TOOL',
+
+            'url' => null,
+        ],
+
+    ],
+    'clients' => [
+
+        [
+            'name' => 'Sao Kim Branding',
+            'logo' => 'assets/images/clients/saokim.svg',
+            'url' => null,
+        ],
+
+        [
+            'name' => 'Eco Tour Thái Bình',
+            'logo' => 'assets/images/clients/ecotour.svg',
+            'url' => null,
+        ],
+
+        [
+            'name' => 'KES Group',
+            'logo' => 'assets/images/clients/kes.svg',
+            'url' => null,
+        ],
+
+    ],
+    'services' => [
+
+        [
+            'number' => '01',
+            'title' => 'WordPress Development',
+            'description' =>
+            'Website doanh nghiệp, custom theme, ACF, Elementor và các chức năng WordPress theo yêu cầu.',
+        ],
+
+        [
+            'number' => '02',
+            'title' => 'E-commerce',
+            'description' =>
+            'WooCommerce, Laravel, quản lý sản phẩm, thanh toán và tích hợp các dịch vụ bên thứ ba.',
+        ],
+
+        [
+            'number' => '03',
+            'title' => 'Frontend Development',
+            'description' =>
+            'Responsive UI, animation, interactive experience và tối ưu trải nghiệm người dùng.',
+        ],
+
+        [
+            'number' => '04',
+            'title' => 'Technical SEO',
+            'description' =>
+            'Tối ưu cấu trúc website, tốc độ, Core Web Vitals và các yếu tố SEO kỹ thuật.',
+        ],
+
+        [
+            'number' => '05',
+            'title' => 'Plugin Development',
+            'description' =>
+            'Phát triển plugin và module WordPress tùy chỉnh theo nghiệp vụ thực tế.',
+        ],
+
+        [
+            'number' => '06',
+            'title' => 'Website Maintenance',
+            'description' =>
+            'Bảo trì, sửa lỗi, cập nhật và nâng cấp website trong quá trình vận hành.',
+        ],
+
+    ],
 ];
