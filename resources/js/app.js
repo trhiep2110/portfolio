@@ -20,6 +20,8 @@ import { initThemeTransition } from './theme-transition';
 
 import { initPortraitMorph } from './portrait-morph';
 
+import { initProjectsNav } from './projects-nav';
+
 document.addEventListener(
     'DOMContentLoaded',
     () => {
@@ -34,5 +36,6 @@ document.addEventListener(
         initTechStackPhysics();
         initThemeTransition();
         initPortraitMorph();
+        initProjectsNav();
     }
 );

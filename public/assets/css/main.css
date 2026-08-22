@@ -5236,7 +5236,6 @@ html[data-theme="dark"] .work-stat:not(:last-child) {
 
 
 .clients-section__heading h2 {
-    max-width: 12ch;
 
     margin: 16px 0 0;
 
@@ -5296,12 +5295,10 @@ html[data-theme="dark"] .work-stat:not(:last-child) {
 
 .client-logo img {
     max-width: 140px;
-    max-height: 46px;
-
+    max-height: 64px;
     object-fit: contain;
-
-    filter: grayscale(1);
-
+    filter: brightness(0) invert(1);
+    -webkit-filter: brightness(0) invert(1);
     opacity: .45;
 
     transition:
@@ -5455,36 +5452,7 @@ html[data-theme="dark"] .work-stat:not(:last-child) {
 }
 
 
-@media (max-width: 900px) {
 
-    .services-list {
-        grid-template-columns: 1fr;
-    }
-
-
-    .service-item:nth-child(odd) {
-        border-right: 0;
-    }
-
-}
-
-
-@media (max-width: 600px) {
-
-    .service-item {
-        grid-template-columns:
-            32px 1fr;
-
-        gap: 12px;
-    }
-
-
-    .service-item p {
-        grid-column:
-            2;
-    }
-
-}
 
 /* RESPONSIVE */
 
@@ -5653,6 +5621,19 @@ html[data-theme="dark"] .work-stat:not(:last-child) {
 
 /*mobile*/
 @media screen and (max-width: 767px) {
+    .service-item {
+        grid-template-columns:
+            32px 1fr;
+
+        gap: 12px;
+    }
+
+
+    .service-item p {
+        grid-column:
+            2;
+    }
+
     .work-projects {
         grid-template-columns: 1fr;
 

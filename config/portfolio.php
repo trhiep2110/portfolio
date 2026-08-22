@@ -551,22 +551,60 @@ return [
     'clients' => [
 
         [
-            'name' => 'Sao Kim Branding',
-            'logo' => 'assets/images/clients/saokim.svg',
+            'name' => 'Mangala Complex',
+            'logo' => 'assets/images/clients/mangala-complex.svg',
+            'url' => null,
+        ],
+
+        [
+            'name' => 'Hanoian',
+            'logo' => 'assets/images/clients/hanoian.png',
+            'url' => null,
+        ],
+
+
+        [
+            'name' => 'Onnop',
+            'logo' => 'assets/images/clients/onnop.svg',
             'url' => null,
         ],
 
         [
             'name' => 'Eco Tour Thái Bình',
-            'logo' => 'assets/images/clients/ecotour.svg',
+            'logo' => 'assets/images/clients/ecotourthaibinh.svg',
             'url' => null,
         ],
 
         [
-            'name' => 'KES Group',
-            'logo' => 'assets/images/clients/kes.svg',
+            'name' => 'Văn Lang Empire',
+            'logo' => 'assets/images/clients/logo-vanlang.png',
             'url' => null,
         ],
+
+        [
+            'name' => 'HBM COMP',
+            'logo' => 'assets/images/clients/hbm_comp.png',
+            'url' => null,
+        ],
+
+        [
+            'name' => 'Đào tạo Hộ Minh',
+            'logo' => 'assets/images/clients/hominh.png',
+            'url' => null,
+        ],
+
+        [
+            'name' => 'Letek VietNam',
+            'logo' => 'assets/images/clients/letek.png',
+            'url' => null,
+        ],
+
+        [
+            'name' => 'Vu Watch',
+            'logo' => 'assets/images/clients/vuwatch.svg',
+            'url' => null,
+        ],
+
 
     ],
     'services' => [
