@@ -9,9 +9,7 @@ return [
             'icon' => 'code',
             'label' => 'MID AUTUMN',
             'category' => 'Laravel Website',
-
             'title' => 'Website bán bánh trung thu',
-
             'description' => 'Hệ thống thương mại điện tử xây dựng bằng Laravel, hỗ trợ quản lý sản phẩm, giỏ hàng, đơn hàng, thanh toán, chatbot AI và hệ thống quản trị.',
             'image' => 'assets/images/project-placeholder.svg',
             'url' => null,
@@ -47,6 +45,91 @@ return [
 
             'link' => null,
 
+            'github' => null,
+        ],
+
+        [
+            'id' => 'shopdonam',
+            'group' => 'ecommerce',
+            'icon' => 'code',
+            'label' => 'MID AUTUMN',
+            'category' => 'Laravel Website',
+            'title' => 'Shop đồ nam',
+            'description' => 'Hệ thống thương mại điện tử xây dựng bằng Laravel, hỗ trợ quản lý sản phẩm, giỏ hàng, đơn hàng, thanh toán, chatbot AI và hệ thống quản trị.',
+            'image' => 'assets/images/project-placeholder.svg',
+            'url' => null,
+            'scale' => 'Đồ án cá nhân',
+
+            'rating' => 'Full-stack · Laravel',
+
+            'features' => [
+                'Quản lý sản phẩm và danh mục',
+                'Giỏ hàng và đặt hàng',
+                'Thanh toán VNPay',
+                'Chatbot Gemini AI',
+                'Media Manager',
+                'Dashboard thống kê',
+            ],
+
+            'contributions' => [
+                'Thiết kế giao diện website',
+                'Xây dựng backend Laravel',
+                'Thiết kế cơ sở dữ liệu MySQL',
+                'Xây dựng hệ thống quản trị',
+                'Tích hợp API và dịch vụ bên ngoài',
+            ],
+
+            'stack' => [
+                'Laravel',
+                'PHP',
+                'MySQL',
+                'JavaScript',
+                'jQuery',
+                'Chart.js',
+            ],
+
+            'link' => null,
+
+            'github' => null,
+        ],
+
+
+        [
+            'id' => 'eco-tour',
+            'group' => 'wordpress',
+            'icon' => 'layout',
+            'label' => 'ECO TOUR',
+            'category' => 'WordPress',
+            'title' => 'Eco Tour Thái Bình',
+            'description' => 'Website du lịch sinh thái giới thiệu dịch vụ tại Rừng Dừa Bảy Mẫu Hội An, tập trung vào trải nghiệm khách hàng, dịch vụ tour và nhà hàng.',
+            'image' => 'assets/images/project-placeholder.svg',
+            'url' => null,
+            'scale' => 'Website doanh nghiệp',
+            'rating' => 'WordPress · Frontend',
+            'features' => [
+                'Trang giới thiệu dịch vụ',
+                'Danh sách tour',
+                'Menu nhà hàng',
+                'Responsive đa thiết bị',
+                'Quản lý nội dung WordPress',
+            ],
+            'contributions' => [
+                'Thiết kế UI website',
+                'Phát triển giao diện WordPress',
+                'Custom shortcode',
+                'Custom post type và taxonomy',
+                'Tối ưu responsive',
+            ],
+            'stack' => [
+                'WordPress',
+                'PHP',
+                'JavaScript',
+                'CSS',
+                'ACF',
+                'Elementor',
+            ],
+
+            'link' => null,
             'github' => null,
         ],
 
@@ -89,16 +172,72 @@ return [
             'github' => null,
         ],
 
+        [
+            'id' => 'eco-tour',
+            'group' => 'wordpress',
+            'icon' => 'layout',
+            'label' => 'ECO TOUR',
+            'category' => 'WordPress',
+            'title' => 'Eco Tour Thái Bình',
+            'description' => 'Website du lịch sinh thái giới thiệu dịch vụ tại Rừng Dừa Bảy Mẫu Hội An, tập trung vào trải nghiệm khách hàng, dịch vụ tour và nhà hàng.',
+            'image' => 'assets/images/project-placeholder.svg',
+            'url' => null,
+            'scale' => 'Website doanh nghiệp',
+            'rating' => 'WordPress · Frontend',
+            'features' => [
+                'Trang giới thiệu dịch vụ',
+                'Danh sách tour',
+                'Menu nhà hàng',
+                'Responsive đa thiết bị',
+                'Quản lý nội dung WordPress',
+            ],
+            'contributions' => [
+                'Thiết kế UI website',
+                'Phát triển giao diện WordPress',
+                'Custom shortcode',
+                'Custom post type và taxonomy',
+                'Tối ưu responsive',
+            ],
+            'stack' => [
+                'WordPress',
+                'PHP',
+                'JavaScript',
+                'CSS',
+                'ACF',
+                'Elementor',
+            ],
+
+            'link' => null,
+            'github' => null,
+        ],
+
+        [
+            'id' => 'eco-tour',
+            'group' => 'wordpress',
+            'icon' => 'layout',
+            'label' => 'ECO TOUR',
+            'category' => 'WordPress',
+            'title' => 'Eco Tour Thái Bình',
+            'description' => 'Website du lịch sinh thái giới thiệu dịch vụ tại Rừng Dừa Bảy Mẫu Hội An, tập trung vào trải nghiệm khách hàng, dịch vụ tour và nhà hàng.',
+            'image' => 'assets/images/project-placeholder.svg',
+            'url' => null,
+            'scale' => 'Website doanh nghiệp',
+            'rating' => 'WordPress · Frontend',
+
+            'link' => null,
+            'github' => null,
+        ],
+
     ],
     'stats' => [
         [
-            'value' => 20,
+            'value' => 100,
             'suffix' => '+',
             'label' => 'Dự án hoàn thành',
         ],
 
         [
-            'value' => 15,
+            'value' => 100,
             'suffix' => '+',
             'label' => 'Khách hàng & đối tác',
         ],
@@ -111,7 +250,7 @@ return [
 
         [
             'value' => 100,
-            'suffix' => '+',
+            'suffix' => '%',
             'label' => 'Khách hàng hài lòng',
         ],
 
@@ -180,19 +319,14 @@ return [
 
 
         'education' => [
-
             [
                 'school' => 'Học viện Công nghệ Bưu chính Viễn thông',
-
                 'degree' => 'Công nghệ thông tin',
-
                 'period' => '2022 - 2026',
-
                 'note' => 'Đồ án tốt nghiệp: Website thương mại điện tử Laravel',
-
+                'logo' => 'assets/images/Logo_PTIT.jpg',
                 'url' => null,
             ],
-
         ],
 
 
@@ -551,17 +685,16 @@ return [
     'clients' => [
 
         [
-            'name' => 'Mangala Complex',
-            'logo' => 'assets/images/clients/mangala-complex.svg',
+            'name' => 'ISD Việt Nam',
+            'logo' => 'assets/images/clients/logo-isdvietnam.svg',
             'url' => null,
         ],
 
         [
-            'name' => 'Hanoian',
-            'logo' => 'assets/images/clients/hanoian.png',
+            'name' => 'Giáo dân',
+            'logo' => 'assets/images/clients/giaodan.png',
             'url' => null,
         ],
-
 
         [
             'name' => 'Onnop',
@@ -602,6 +735,22 @@ return [
         [
             'name' => 'Vu Watch',
             'logo' => 'assets/images/clients/vuwatch.svg',
+            'url' => null,
+        ],
+
+        [
+            'name' => 'Flatmart',
+            'logo' => 'assets/images/clients/logo-flatmart.svg',
+            'url' => null,
+        ],
+        [
+            'name' => 'Unix',
+            'logo' => 'assets/images/clients/unix.svg',
+            'url' => null,
+        ],
+        [
+            'name' => 'Petsu',
+            'logo' => 'assets/images/clients/petsu.png',
             'url' => null,
         ],
 

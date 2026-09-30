@@ -46,7 +46,7 @@
 
                     <div class="contact-hero__actions">
 
-                        <a href="mailto:tranhiep211023@gmail.com" class="contact-primary-btn magnetic">
+                        <a href="https://zalo.me/0336029198" target="_blank" class="contact-primary-btn magnetic">
                             Liên hệ
                             <span>↗</span>
                         </a>
@@ -68,18 +68,11 @@
                         <div class="contact-direct-card__head">
 
                             <div>
-                                <p>
-                                    DIRECT LINE
-                                </p>
+                                <p>DIRECT LINE</p>
 
-                                <h2>
-                                    Bắt đầu với thông tin
-                                </h2>
+                                <h2> Bắt đầu với thông tin</h2>
                             </div>
-
-                            <span class="contact-direct-card__head-icon">
-                                ✉
-                            </span>
+                            <span class="contact-direct-card__head-icon">✉</span>
 
                         </div>
 
@@ -153,7 +146,8 @@
 
 
                             {{-- LinkedIn --}}
-                            <a href="#" target="_blank" rel="noopener noreferrer" class="contact-channel">
+                            <a href="https://www.linkedin.com/in/hi%E1%BB%87p-tr%E1%BA%A7n-197128338/" target="_blank"
+                                rel="noopener noreferrer" class="contact-channel">
                                 <span class="contact-channel__icon">
                                     <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
                                         viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
@@ -178,7 +172,8 @@
 
 
                             {{-- Facebook --}}
-                            <a href="#" target="_blank" rel="noopener noreferrer" class="contact-channel">
+                            <a href="https://www.facebook.com/tranhiep2110" target="_blank" rel="noopener noreferrer"
+                                class="contact-channel">
                                 <span class="contact-channel__icon">
                                     <svg viewBox="0 0 24 24">
                                         <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />

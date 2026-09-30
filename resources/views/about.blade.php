@@ -196,7 +196,8 @@
                             <article class="education-item">
 
                                 <div class="education-logo">
-                                    {{ mb_substr($education['school'], 0, 1) }}
+                                    <img src="{{ asset($education['logo']) }}" alt="{{ $education['school'] }}"
+                                        loading="lazy" draggable="false">
                                 </div>
 
 

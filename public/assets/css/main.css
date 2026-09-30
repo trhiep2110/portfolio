@@ -2879,30 +2879,24 @@ html.dark .about-intro-card {
 .education-logo {
     width: 48px;
     height: 48px;
-
     display: flex;
-
     flex-shrink: 0;
-
     align-items: center;
-
     justify-content: center;
-
     border:
         1px solid color-mix(in srgb,
             var(--foreground) 15%,
             transparent);
 
     border-radius: 14px;
-
     color:
         color-mix(in srgb,
             var(--foreground) 60%,
             transparent);
 
     font-size: 18px;
-
     font-weight: 600;
+    overflow: hidden;
 }
 
 
@@ -5005,11 +4999,8 @@ html[data-theme="dark"] .work-stat:not(:last-child) {
 
 .plugin-item__tags--stack span {
     border-radius: 8px;
-
     background: var(--foreground);
-
     color: var(--background);
-
     font-family:
         "SFMono-Regular",
         Consolas,
@@ -5021,11 +5012,9 @@ html[data-theme="dark"] .work-stat:not(:last-child) {
 
 .work-projects {
     display: grid;
-    grid-template-columns:
-        repeat(2, minmax(0, 1fr));
-    gap: clamp(40px, 5vw, 70px) clamp(24px, 4vw, 48px);
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: clamp(24px, 3vw, 40px);
 }
-
 
 .work-project-card {
     min-width: 0;
